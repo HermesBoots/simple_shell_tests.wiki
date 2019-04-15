@@ -1,4 +1,4 @@
-##Follow this format:
+## Follow this format:
 
 ```
 #!/bin/bash
